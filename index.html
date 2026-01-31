@@ -1,0 +1,463 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W3Schools Style Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #000;
+      padding: 10px 0;
+      font-size: 14px;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .navbar a {
+      color: #ccc;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    .navbar a:hover {
+      color: #fff;
+    }
+
+    /* Main container */
+    .container {
+      padding: 100px 20px 40px ;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .subheading {
+      color: #fdd835;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    /* Search */
+    .search-container {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .search-bar {
+      width: 400px;
+      max-width: 90%;
+      padding: 12px 20px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      border-radius:25px 0 0 25px;
+      height:45px;
+      box-sizing: border-box;
+    }
+
+    .search-button {
+      padding: 12px 20px;
+      background: #4CAF50;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 0 25px 25px 0;
+      height:45px;
+    }
+
+    .start-link {
+      display: block;
+      margin-top: 30px;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    .section {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 50px;
+      padding: 40px;
+      flex-wrap: wrap;
+    }
+
+    .html-section { background-color: lightblue; }
+    .css-section { background-color: yellow; }
+    .javascript-section { background-color: black; }
+    .python-section { background-color: lightgray; }
+    .sql-section { background-color: lightblue; }
+
+    .left, .right {
+      flex: 1;
+      border-radius: 5px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .left { text-align: center; }
+    .right { border: 1px solid lightgray; }
+
+    .left h1 { font-size: 70px; margin-bottom: 10px; color:black; }
+    .left p { margin-bottom: 20px; color:black; }
+
+    /* Button */
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      margin-bottom: 15px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .btn-green { background-color: green; color: white; }
+    .yellow-btn { background-color: yellow; }
+    .black { background-color: black; color: white; }
+    .pink { background-color: pink; }
+    .white { background-color: white; color: black; }
+
+    /* Code examples */
+    pre {
+      background-color: #f8f8f8;
+      border-left: 5px solid green;
+      padding: 20px;
+      text-align: left;
+      white-space: pre-wrap;
+      margin: 0;
+      color:black;
+    }
+
+    .javascript-section pre { color:white; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .section { flex-direction: column; }
+      .search-container { flex-direction: column; }
+    }
+
+    /* Cards */
+    .cards-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    @media (min-width: 768px) {
+      .cards-container { grid-template-columns: repeat(2, 1fr); }
+    }
+    .card {
+      padding: 40px 20px;
+      text-align: center;
+      border-radius: 8px;
+      color: black;
+    }
+    .card h2 { margin: 0; font-size: 28px; }
+    .card p { margin: 10px 0 20px; font-size: 16px; }
+    .card button {
+      background-color: #222;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .php { background-color: #f9c5c0; }
+    .jquery { background-color: #fff3b0; }
+    .java { background-color: #f5efef; }
+    .cpp { background-color: #d9f0e3; }
+    .w3css { background-color: #a6d6d6; }
+    .bootstrap { background-color: #f2f2f2; }
+
+    /* Box container */
+    .box-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .box {
+      color: black;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 90px;
+      margin: 5px;
+      border-radius: 5px;
+      text-align: center;
+    }
+    .first { flex: 1 1 calc(50% - 10px); }
+    .other { flex: 0 0 calc(25% - 10px); }
+    .two-col { flex: 1 1 calc(50% - 10px); }
+
+    .red { background-color: #f5b6b6; }
+    .yellow { background-color: #f5e5a0; }
+    .gray { background-color: #d3d3d3; }
+    .green { background-color: #a9d0c6; }
+    .blue { background-color: #9dd3d1; }
+
+    @media (max-width: 768px) {
+      .first { flex: 1 1 100%; }
+      .other { flex: 1 1 calc(50% - 10px); }
+      .two-col { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#">HTML</a>
+    <a href="#">CSS</a>
+    <a href="#">JAVASCRIPT</a>
+    <a href="#">SQL</a>
+    <a href="#">PYTHON</a>
+    <a href="#">JAVA</a>
+    <a href="#">PHP</a>
+    <a href="#">HOW TO</a>
+    <a href="#">W3.CSS</a>
+    <a href="#">C</a>
+    <a href="#">C++</a>
+    <a href="#">C#</a>
+    <a href="#">BOOTSTRAP</a>
+    <a href="#">REACT</a>
+    <a href="#">MYSQL</a>
+    <a href="#">Jquery</a>
+    <a href="#">XML</a>
+    <a href="#">Django</a>
+    <a href="#">AppML</a>
+  </div>
+
+  <!-- Main Section -->
+  <div class="container">
+    <h1 style="color:white;">Learn to Code</h1>
+    <p class="subheading">With the world's largest web developer site.</p>
+
+    <div class="search-container">
+      <input class="search-bar" type="text" placeholder="Search our tutorials, e.g. HTML">
+      <button class="search-button">&#128269;</button>
+    </div>
+
+    <a href="#" class="start-link">Not Sure Where To Begin?</a>
+  </div>
+
+  <!-- HTML Section -->
+  <div class="section html-section">
+    <div class="left">
+      <h1>HTML</h1>
+      <p>The language for building web pages</p>
+      <button class="btn-green">Learn HTML</button><br>
+      <button class="yellow-btn">Video Tutorial</button><br>
+      <button class="black">HTML Reference</button><br>
+      <button class="pink">Get Certified</button>
+    </div>
+    <div class="right">
+      <b>HTML Example:</b>
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;HTML Tutorial&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;This is a heading&lt;/h1&gt;
+&lt;p&gt;This is a paragraph&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+      <button class="btn-green">Try it Yourself</button>
+    </div>
+  </div>
+
+  <!-- CSS Section -->
+  <div class="section css-section">
+    <div class="left">
+      <h1>CSS</h1>
+      <p>The language for styling web pages</p>
+      <button class="btn-green">Learn CSS</button><br>
+      <button class="black">CSS Reference</button><br>
+      <button class="pink">Get Certified</button>
+    </div>
+    <div class="right">
+      <b>CSS Example:</b>
+      <pre>
+body {
+  background-color: lightblue;
+}
+h1 {
+  color: white;
+  text-align: center;
+}
+p {
+  font-family: verdana;
+}
+      </pre>
+      <button class="btn-green">Try it Yourself</button>
+    </div>
+  </div>
+
+  <!-- JavaScript Section -->
+  <div class="section javascript-section">
+    <div class="left">
+      <h1 style="color:white;">JavaScript</h1>
+      <p style="color:white;">The language for programming web pages</p>
+      <button class="btn-green">Learn JavaScript</button><br>
+      <button class="white">JavaScript Reference</button><br>
+      <button class="pink">Get Certified</button>
+    </div>
+    <div class="right">
+      <b style="color:white;">JavaScript Example:</b>
+      <pre>
+<p id="demo">Click the button below!</p>
+<button onclick="myFunction()">Click Me!</button>
+<script>
+function myFunction(){
+  let x = document.getElementById("demo");
+  x.style.fontSize="25px";
+  x.style.color="red";
+}
+</script>
+      </pre>
+      <button class="btn-green">Try it Yourself</button>
+    </div>
+  </div>
+
+  <!-- Python Section -->
+  <div class="section python-section">
+    <div class="left">
+      <h1>Python</h1>
+      <p>A popular programming language</p>
+      <button class="btn-green">Learn Python</button><br>
+      <button class="white">Python Reference</button><br>
+      <button class="pink">Get Certified</button>
+    </div>
+    <div class="right">
+      <b>Python Example:</b>
+      <pre>
+if 5 > 2:
+    print("Five is greater than two!")
+      </pre>
+      <button class="btn-green">Try it Yourself</button>
+    </div>
+  </div>
+
+  <!-- SQL Section -->
+  <div class="section sql-section">
+    <div class="left">
+      <h1>SQL</h1>
+      <p>A language for accessing databases</p>
+      <button class="btn-green">Learn SQL</button><br>
+      <button class="white">SQL Reference</button><br>
+      <button class="pink">Get Certified</button>
+    </div>
+    <div class="right">
+      <b>SQL Example:</b>
+      <pre>
+SELECT * FROM customers
+WHERE country = 'Mexico';
+      </pre>
+      <button class="btn-green">Try it Yourself</button>
+    </div>
+  </div>
+
+  <!-- Cards -->
+  <div class="cards-container">
+    <div class="card php">
+      <h2>PHP</h2>
+      <p>A web server programming language</p>
+      <button>Learn PHP</button>
+    </div>
+    <div class="card jquery">
+      <h2>jQuery</h2>
+      <p>A JS library for developing web pages</p>
+      <button>Learn jQuery</button>
+    </div>
+    <div class="card java">
+      <h2>Java</h2>
+      <p>A programming language</p>
+      <button>Learn Java</button>
+    </div>
+    <div class="card cpp">
+      <h2>C++</h2>
+      <p>A programming language</p>
+      <button>Learn C++</button>
+    </div>
+    <div class="card w3css">
+      <h2>W3.CSS</h2>
+      <p>A CSS framework for faster and better responsive web pages</p>
+      <button>Learn W3.CSS</button>
+    </div>
+    <div class="card bootstrap">
+      <h2>Bootstrap</h2>
+      <p>A CSS framework for designing better web pages</p>
+      <button>Learn Bootstrap</button>
+    </div>
+  </div>
+
+  <!-- Box Container -->
+  <div class="box-container">
+    <div class="box red first">C</div>
+    <div class="box yellow first">C#</div>
+    <div class="box gray other">R</div>
+    <div class="box green other">Kotlin</div>
+    <div class="box blue other">Node.js</div>
+    <div class="box red other">React</div>
+    <div class="box yellow other">JSON</div>
+    <div class="box gray other">Vue</div>
+    <div class="box green other">MySQL</div>
+    <div class="box blue other">XML</div>
+    <div class="box red other">Sass</div>
+    <div class="box yellow other">Icons</div>
+    <div class="box gray other">RWD</div>
+    <div class="box green other">Graphics</div>
+    <div class="box blue other">SVG</div>
+    <div class="box red other">Canvas</div>
+    <div class="box yellow other">Raspberry Pi</div>
+    <div class="box gray other">Cyber Security</div>
+    <div class="box green other">Colors</div>
+    <div class="box blue other">Git</div>
+    <div class="box red other">Matplotlib</div>
+    <div class="box yellow other">NumPy</div>
+    <div class="box gray other">Pandas</div>
+    <div class="box green other">Scipy</div>
+    <div class="box blue other">ASP</div>
+    <div class="box red other">AngularJS</div>
+    <div class="box yellow other">AppML</div>
+    <div class="box gray other">Go</div>
+    <div class="box green other">TypeScript</div>
+    <div class="box blue other">Django</div>
+    <div class="box red other">MongoDB</div>
+    <div class="box yellow other">Statistics</div>
+    <div class="box green other">Data Science</div>
+    <div class="box gray other">PostgresSQL</div>
+    <div class="box blue other">HowTo</div>
+    <div class="box red other">Rust</div>
+    <div class="box yellow other">Spaces</div>
+    <div class="box blue other">TypingSpeed</div>
+    <div class="box blue two-col">Excel</div>
+    <div class="box yellow two-col">DSA-Data Structure Algorithms</div>
+    <div class="box red two-col">Machine Learning</div>
+    <div class="box gray two-col">Artificial Intelligence</div>
+    <div class="box green two-col">Introduction To Programming</div>
+    <div class="box blue two-col">Bash</div>
+  </div>
+
+</body>
+</html>
